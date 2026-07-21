@@ -54,7 +54,7 @@ Playlist
 - Revenue remained relatively stable with a few notable peaks and dips.
 
 ## Files Included
-- <a href="https://github.com/Ess-KE/Netflix-Content-Analysis-Project/blob/main/Chinook%20final.sql">chinook_sql_analysis</a>
+- <a href="https://github.com/Ess-KE/Chinook_Database_SQL_Analysis/blob/main/Chinook%20final.sql">chinook_sql_analysis</a>
 - <a href="https://github.com/Ess-KE/Chinook_Database_SQL_Analysis/blob/main/Chinook%20documentation.pdf">Project Report</a>
 
 ## Tools Used
